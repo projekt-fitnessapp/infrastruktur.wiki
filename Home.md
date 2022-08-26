@@ -1,0 +1,1 @@
+Herzlich Willkommen im Infrastruktur Wiki, hier findest du alle Infos Rund um die Infrastruktur unseres Projekts.
