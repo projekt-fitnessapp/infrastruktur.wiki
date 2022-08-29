@@ -7,6 +7,7 @@
 ### Inhalt
 * Nachbesprechung Workflows
 * Zusammenfassen Aufgaben
+* Klärung ob man Issues zu projects zuordnen kann
 
 ### TODOS
 
