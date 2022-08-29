@@ -3,11 +3,13 @@
 
 **Zeit**: 11:00 - 12:00
 
-###Inhalt
+### Inhalt
+
 * Robins Server Setup
 * Robins Container Setup
 * Festlegung Support Workflow: **Immer Tickets erstellen lassen**
 * Fynns coole Bot support Workflows mit Emojis 😄
-###TODOS
+
+### TODOS
 Robin: Frontend Pipelines setupen 
 Fynn:  Monitoring setup
