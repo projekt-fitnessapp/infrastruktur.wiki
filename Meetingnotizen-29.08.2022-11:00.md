@@ -1,4 +1,5 @@
-###Meetingnotizen 26.08.2022
+### Meetingnotizen 26.08.2022
+
 **Anwesend**: Robin, Fynn
 
 **Zeit**: 11:00 - 12:00
